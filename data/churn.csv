@@ -1,0 +1,9 @@
+tenure,monthly_charges,usage,contract,churn
+1,70,5,Monthly,1
+12,50,20,Yearly,0
+3,80,8,Monthly,1
+24,40,30,Yearly,0
+6,90,10,Monthly,1
+18,60,25,Yearly,0
+2,85,6,Monthly,1
+30,35,40,Yearly,0
